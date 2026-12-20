@@ -1,0 +1,8 @@
+# Production app: Python inference of the ORIGINAL Teachable Machine TFJS export.
+# No TensorFlow installation is needed, because NumPy/SciPy execute its weights.
+# Streamlit Cloud: select a Python version that supports these package versions.
+streamlit>=1.40,<2
+numpy>=1.26,<3
+scipy>=1.11,<2
+Pillow>=10,<13
+pandas>=2,<3

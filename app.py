@@ -26,7 +26,7 @@ st.set_page_config(
 )
 
 ROOT = Path(__file__).resolve().parent
-MODEL_DIR = ROOT / "animal_model"
+MODEL_DIR = Path(__file__).parent
 Image.MAX_IMAGE_PIXELS = 28_000_000
 MAX_BYTES = 12 * 1024 * 1024
 ICON = {"Cat": "🐱", "Dog": "🐶", "Bird": "🐦"}
